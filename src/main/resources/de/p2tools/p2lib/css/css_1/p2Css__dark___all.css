@@ -16,7 +16,11 @@
 
  /*  style sheet for the dark-theme */
 .root {
-    -fx-base: #2b2b2b; /* Hintergrund gesamtes GUI */
+    -style-extra-pane-color: derive(-fx-base, 45%);
+    -lblSelectedLines-color-1: derive(-fx-base, 70%);
+    -lblSelectedLines-color-2: derive(-fx-base, 40%);
+
+   -fx-base: #2b2b2b; /* Hintergrund gesamtes GUI */
     -fx-accent: #e7eff7; /* Menü: selektiert */
     -fx-focus-color: #dfdfdf; /* selektierte Elemente */
     -fx-faint-focus-color: #efefef22; /* selektierte Elemente */

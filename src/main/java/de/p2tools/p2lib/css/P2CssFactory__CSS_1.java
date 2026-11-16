@@ -39,7 +39,14 @@ public class P2CssFactory__CSS_1 {
         return new String[]{
                 "de/p2tools/p2lib/css/css_1/p2Css__all.css",
                 "de/p2tools/p2lib/css/css_1/p2Css__all___fx.css",
+                "de/p2tools/p2lib/css/css_1/p2Css__all___startDialog.css",
                 "de/p2tools/p2lib/css/css_1/p2Css__all___button.css",
+                "de/p2tools/p2lib/css/css_1/p2Css__all___funcBtn.css",
+                "de/p2tools/p2lib/css/css_1/p2Css__all___funcBtnTable.css",
+                "de/p2tools/p2lib/css/css_1/p2Css__all___funcBtnToolBar.css",
+                "de/p2tools/p2lib/css/css_1/p2Css__all___funcTips.css",
+                "de/p2tools/p2lib/css/css_1/p2Css__all___funcMenu.css",
+
                 "de/p2tools/p2lib/css/css_1/p2Css__all___gui.css",
                 "de/p2tools/p2lib/css/css_1/p2Css__all___maskerPane.css",
                 "de/p2tools/p2lib/css/css_1/p2Css__all___toggleSwitch.css",
