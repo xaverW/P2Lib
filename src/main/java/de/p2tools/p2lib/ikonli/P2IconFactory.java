@@ -208,7 +208,10 @@ public class P2IconFactory {
         BTN_REPLAY("mdi2r-reply", 18),
         BTN_REPLAY_ALL("mdi2r-reply-all", 18),
         BTN_SHARE("mdi2s-share", 18),
-        BTN_SHARE_ALL("mdi2s-share-all", 18);
+        BTN_SHARE_ALL("mdi2s-share-all", 18),
+        BTN_COMPARE("mdoal-compare_arrows", 18),
+        BTN_COMPARE_S("mdoal-compare_arrows", 15),
+        BTN_COMPARE_B("mdoal-compare_arrows", 25);
 
         private final String literal;
         private int size = 18;
